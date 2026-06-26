@@ -1,0 +1,16 @@
+{
+  "name": "compkitonemcp",
+  "version": "1.0.0",
+  "description": "同一の kintone データに対して、**CData Connect AI MCP**（kintone コネクタ経由）と **ネイティブ kintone MCP**（ローカル stdio）を Claude API 経由で動かし、 トークン数・コスト・ツール呼び出し回数・レイテンシ・成功率を比較する。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@kintone/mcp-server": "^1.6.0"
+  }
+}
